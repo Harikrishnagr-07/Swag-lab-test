@@ -1,7 +1,7 @@
 Packages :
 
-selenium
-openpyxl
+selenium,
+openpyxl,
 pytest
 
 Requirements:
